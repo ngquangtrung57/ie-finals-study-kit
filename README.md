@@ -27,8 +27,12 @@ Each kit holds, for its course:
   general knowledge in lecture order, B12 "paper word -> final answer" (words marked (L) are lecture words), B2 cont.
   Weight: the 2425 and 2526 papers and the tutorials (2324 is low weight). About 3.8 pt font.
   The old IE4476 sheet is kept as `IE4476_cheatsheet_v2.pdf`.
-  **IE4483 sheet (v2, v1.11):** every block has a **PAPER WORDS** line (the papers' exact wording) and a
-  **FINAL ANSWER** line, one pair for each question type.
+  **IE4483 sheet (v3 layout since v1.17):** general, not tied to past papers. Each topic has **SOLVE** cards
+  (what the question gives and asks, symbols, numbered steps, one small slide-style example) and a **THEORY** card
+  (definitions, reasons and compare tables in plain sentences, for explain / compare questions). Side 1 = Part I
+  (search, games, association rules, FP-growth, decision trees, evaluation, k-NN, SVM); side 2 = Part II (backprop,
+  perceptron and design, CNN, over/under-fitting, clustering, Bayes, PCA and regression) and a "statements that
+  are TRUE" card for multiple-choice questions. Same 6-column layout and font as the IE4476 sheet.
 - **Exam how-to book** (PDF, IE4476: 213 pages, IE4483: 244 pages; rewritten in v1.2): the practical version of the
   notes, without background theory. For each exam task, one example is solved step by step: each step gives the
   general rule, then the same step on the example, with a picture whenever the step changes something you can draw.
